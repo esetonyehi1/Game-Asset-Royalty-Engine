@@ -238,7 +238,6 @@
     (ok sale-id)
   )
 )
-
 ;; Transfer asset ownership (without payment)
 (define-public (transfer-asset (asset-id uint) (recipient principal))
   (let
