@@ -256,7 +256,6 @@
     (ok true)
   )
 )
-
 ;; Update royalty percentage (creator only)
 (define-public (update-royalty-percentage (asset-id uint) (new-percentage uint))
   (let
