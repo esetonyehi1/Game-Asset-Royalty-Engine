@@ -156,7 +156,6 @@
     (ok asset-id)
   )
 )
-
 ;; Execute a sale with automatic royalty distribution
 (define-public (execute-sale (asset-id uint) (buyer principal) (price uint))
   (let
