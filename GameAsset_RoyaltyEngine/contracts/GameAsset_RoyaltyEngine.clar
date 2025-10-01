@@ -273,7 +273,6 @@
     (ok true)
   )
 )
-
 ;; Deactivate asset (creator only)
 (define-public (deactivate-asset (asset-id uint))
   (let
