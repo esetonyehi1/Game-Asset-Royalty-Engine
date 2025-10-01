@@ -289,7 +289,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw pending royalties (creator only)
 (define-public (withdraw-royalties)
   (let
